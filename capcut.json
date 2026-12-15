@@ -7,14 +7,14 @@
     "language": "en"
   },
   "current": {
-    "version": "20.5.0",
+    "version": "20.6.0",
     "updatedDate": "2026-12-14"
   },
   "previous": {
-    "version": "20.4.0",
-    "updatedDate": "2026-12-07"
+    "version": "20.5.0",
+    "updatedDate": "2026-12-14"
   },
   "currentOrigin": "observed-playstore",
   "previousOrigin": "observed-playstore",
-  "checkedAt": "2026-12-14T19:37:42.797Z"
+  "checkedAt": "2026-12-15T13:54:21.577Z"
 }
